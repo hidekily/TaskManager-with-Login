@@ -1,0 +1,57 @@
+.navbarcss{
+    display: flex;
+    flex-direction: row;
+
+    justify-content: center;
+    align-items: center;
+
+    position: fixed;
+
+    width: 100%;
+    height: 10vh;
+
+    background-color: var(--second-bg);
+}
+
+
+.container_navbar1, .container_navbar2{
+    display: flex;
+    flex-direction: row;
+
+    gap: 8%;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 50%;
+    height: 100%;
+}
+
+.custom_button1, .custom_button2, .custom_button3{
+    height: 50px;
+    width: 50px;
+
+    border-radius: 50px;
+    border: .8 solid var(--warn);
+}
+
+.custom_button1{
+    background-image: url("../images/contrast.png");
+    background-size: 80%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.custom_button2{
+    background-image: url("../images/font-size.png");
+    background-size: 80%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.custom_button1:hover{
+    transform: rotate(180deg);
+}
+.custom_button2:hover{
+    transform: scale(90%);
+}

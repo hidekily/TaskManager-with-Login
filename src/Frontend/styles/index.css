@@ -1,0 +1,52 @@
+:root{
+  --dark1:#1A232E;
+  --dark2:#8BC4E7;
+  --dark3:#D1D5DB;
+  --dark4:#262F3C;
+  --dark5:#D9AB7E; 
+  --light1:#bfbfb5;
+  --light2:#6B8E7D;
+  --light3:#3D3D3D	;
+  --light4:#adad9b;
+  --light5:#E8A99C;
+
+  --small:18px;
+  --big:32px;
+}
+
+[data-theme="dark"]{
+  --bg:var(--dark1);
+  --bg-contrast:var(--dark2);
+  --txt:var(--dark3);
+  --second-bg:var(--dark4);
+  --warn:var(--dark5);
+}
+
+[data-theme="light"]{
+  --bg:var(--light1);
+  --bg-contrast:var(--light2);
+  --txt:var(--light3);
+  --second-bg:var(--light4);
+  --warn:var(--light5);  
+}
+
+[data-size="small"]{
+  font-size: var(--small);
+}
+[data-size="big"]{
+  font-size: var(--big);
+}
+
+body{
+  height: 100vh;
+  width: 100vw;
+  background-color: var(--bg);
+  color: var(--txt);
+}
+
+*{
+  margin: 0;
+  padding: 0;
+
+  transition: .8s ease-in-out;
+}
